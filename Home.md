@@ -54,9 +54,10 @@ After seeing the list of words, you want to add a new word, just enter the learn
 
 > IOSBUS learn rock talk
 
-This will teach the Rhyming game a new word.  Talk now rhymes with rock:
+The Rhyming game has now learned a new word:
 
-Learning rock rhymes with tock
+> Learning rock rhymes with tock
+
 ### The list of commands
 If you're ever on the road and you've forgotten what the commands are, just send:
 
@@ -70,4 +71,4 @@ And you'll see all the available commands:
 Happy Rhyming!
 
 
-please note: no refractory rhymes were harmed in the making for this game.
+Please note: no refractory rhymes were harmed in the making for this game.
