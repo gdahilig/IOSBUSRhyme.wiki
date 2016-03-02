@@ -9,7 +9,7 @@ To get a rhyming words, send SMS message of the rhyme command to the number “4
 
 >      IOSBUS rhyme <word>
 
-"<word>" is the word your want to rhyme with.
+"< word >" is the word your want to rhyme with.
 
 For example, if you wanted a word that rhymes with “happy”, you send to the number “41411” the following SMS message: 
 
