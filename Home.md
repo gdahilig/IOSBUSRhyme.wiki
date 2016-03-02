@@ -2,7 +2,7 @@
 
 ## The Rhyming Game on the iOSBus
 
- On the iOSBus we travel the around country looking for new iOS apps to write.  Our favorite pastime is rhyming words.  Now we’ve made it possible for you to join us in our Rhyming Adventures.  Using your SMS on your phone you can find rhyming words and teach us new words.  Here is how:
+ On the iOSBus we travel all around the country looking for new iOS apps to write.  Our favorite pastime is rhyming words.  Now we’ve made it possible for you to join us in our Rhyming Adventures.  Using your SMS on your phone you can find rhyming words and teach us new words.  Here is how:
 
 ### Rhyming Words
 To get a rhyming words, send SMS message of the rhyme command to the number “41411" on your mobile phone.  The Rhyme command format is:
