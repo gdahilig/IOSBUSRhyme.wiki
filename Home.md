@@ -15,7 +15,7 @@ For example, if you wanted a word that rhymes with “happy”, you send to the 
 
 >      IOSBUS rhyme happy
 
-If the rhyming word has been found (i.e. “pappy”),  you will see the following response:
+If a rhyming word has been found (i.e. “pappy”),  you will see the following response:
 
 >      pappy rhymes with happy
 
@@ -24,33 +24,33 @@ if a rhyming word has not been found, you will see the following message respons
 > I have no rhymes for happy
 
 ### More Rhyming Words
-Once you've gotten your first rhyme, you can easily see the other words on the list by sending to the number j"41411" the next word command ('n').  Following the example above, you can see the next work by just entering:
+Once you've found your first rhyme, you can easily see the other rhyming words  by sending to the number "41411" the next word command ('N').  Following the example above, you can see the next work by just entering:
 
 > N
 
-you see the following message:
+The following message will be displayed:
 
 > sappy rhymes with happy
 
-Once you've view all of the list of rhyming words, the following message will be returned:
+Once you've viewed all of the list of rhyming words, you will see the message:
 
 > No more words
 
 ### Removing words from the list
-While going through the list of rhyming words above, If you find a word that doesn't rhyme with the word, you can remove it by sending:
+While going through the list of rhyming words using the Rhyme and Next commands above, you may find a word that doesn't rhyme with the word. You can easily remove it by sending:
 
 > R
 
-you see the following confirmation message (following the example above):
+Using the example above, you will receive the confirmation message:
 
 > sappy has been removed
 
 ### Learning a New Rhyming Word
 After seeing the list of words, you want to add a new word, just enter the learn command.  The learn command looks like this:
 
-> IOSBUS learn <word> <rhyming word>
+> IOSBUS learn < word > < rhyming word >
 
-<word> is the base word ("happy" in our example above) and <rhyming word> is a the word you want to add that it rhymes with.  Entering:
+< word > is the base word ("happy" in our example above) and < rhyming word > is a the word you want to add that it rhymes with.  Entering:
 
 > IOSBUS learn rock talk
 
@@ -70,3 +70,4 @@ And you'll see all the available commands:
 Happy Rhyming!
 
 
+please note: no refractory rhymes were harmed in the making for this game.
